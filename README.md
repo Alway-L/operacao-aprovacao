@@ -14,6 +14,8 @@ Download direto: https://github.com/Alway-L/operacao-aprovacao/releases/latest/d
 
 O app é uma Trusted Web Activity: abre o site no motor do Chrome, por isso o login Google funciona.
 
-### Assinatura fixa (opcional)
+### Assinatura fixa
 
-Sem configuração, cada versão é assinada com uma chave temporária (para atualizar, desinstale a anterior; o progresso fica salvo na conta Google). Para atualizar por cima, crie em Settings > Secrets and variables > Actions: `KEYSTORE_BASE64` (keystore em base64), `KEYSTORE_PASSWORD` e `KEY_ALIAS`.
+A chave de assinatura fica criptografada em `android/release.jks.enc` (AES-256). O workflow só consegue usá-la com o segredo `KEYSTORE_PASSWORD` (Settings > Secrets and variables > Actions). Sem o segredo, o APK sai com uma chave temporária.
+
+Para abrir em tela cheia, o domínio `alway-l.github.io` publica `/.well-known/assetlinks.json` com a impressão digital dessa chave.

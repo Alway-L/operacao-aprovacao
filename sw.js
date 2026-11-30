@@ -1,5 +1,5 @@
 /* Operação Aprovação · service worker (offline + lembrete) */
-const V = 'oa-1796069643';
+const V = 'oa-1796075502';
 const CORE = ['./', 'index.html', 'banco.json', 'fb.mjs', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 const CACHE_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'www.gstatic.com', 'cdnjs.cloudflare.com'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
