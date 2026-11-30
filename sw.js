@@ -1,5 +1,5 @@
-/* Operação Aprovação · service worker (offline + lembrete) */
-const V = 'oa-1796075647';
+/* Missão Farda · service worker (offline + lembrete) */
+const V = 'oa-1796076816';
 const CORE = ['./', 'index.html', 'banco.json', 'fb.mjs', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 const CACHE_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'www.gstatic.com', 'cdnjs.cloudflare.com'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
@@ -17,6 +17,6 @@ self.addEventListener('fetch', e => {
   }
 });
 self.addEventListener('periodicsync', e => {
-  if (e.tag === 'lembrete') e.waitUntil(self.registration.showNotification('Hora de estudar', { body: 'Suas missões de hoje estão esperando no Operação Aprovação.', icon: 'icon-192.png', badge: 'icon-192.png', tag: 'lembrete', data: { url: './#plano' } }));
+  if (e.tag === 'lembrete') e.waitUntil(self.registration.showNotification('Hora de estudar', { body: 'Suas missões de hoje estão esperando no Missão Farda.', icon: 'icon-192.png', badge: 'icon-192.png', tag: 'lembrete', data: { url: './#plano' } }));
 });
 self.addEventListener('notificationclick', e => { e.notification.close(); e.waitUntil(self.clients.matchAll({ type: 'window' }).then(cs => { const c = cs[0]; if (c) { c.focus(); return c.navigate((e.notification.data || {}).url || './'); } return self.clients.openWindow((e.notification.data || {}).url || './'); })); });

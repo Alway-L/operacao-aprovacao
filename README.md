@@ -1,10 +1,12 @@
-# Operação Aprovação
+# Missão Farda
 
 Simulados, provas completas e área de estudos para os concursos de Guarda Municipal de Fortaleza, PMCE, PCCE, PF e PRF.
 
 - Login com Google e sincronização via Firebase (Auth + Firestore)
 - Banco de questões em `banco.json` (questões inéditas no estilo das bancas)
 - Funciona offline e pode ser instalado como app (PWA)
+
+Desenvolvido por Alway-L | Todos os direitos reservados.
 
 ## App Android (APK)
 

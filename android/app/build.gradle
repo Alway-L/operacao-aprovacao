@@ -14,7 +14,7 @@ android {
         manifestPlaceholders = [
             hostName: 'alway-l.github.io',
             defaultUrl: 'https://alway-l.github.io/operacao-aprovacao/#home',
-            launcherName: 'Aprovação'
+            launcherName: 'Missão Farda'
         ]
     }
     signingConfigs {

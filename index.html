@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Operação Aprovação · Concursos Policiais</title>
+<title>Missão Farda · Concursos Policiais</title>
 <meta name="theme-color" content="#0c0c0e">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -131,7 +131,7 @@ body::before{content:"";position:fixed;left:50%;top:-320px;width:900px;height:62
 @keyframes breathe{50%{opacity:.55;transform:translateX(-50%) scale(1.08)}}
 h1,h2,h3{font-weight:800;letter-spacing:-.02em}.ptitle{font-size:clamp(2rem,4.6vw,3.2rem);letter-spacing:-.04em;line-height:1.02}
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:1.4rem;padding:.9rem clamp(1rem,4vw,3rem);background:var(--glass);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:-.02em;flex:none}.logo i{width:30px;height:30px;border-radius:9px;background:var(--accent);display:grid;place-items:center}.logo i svg{width:18px;height:18px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:-.02em;flex:none}.logo i{width:30px;height:30px;border-radius:9px;background:var(--accent);display:grid;place-items:center}.logo i svg{width:22px;height:22px}
 .tnav{display:flex;gap:.2rem;margin-right:auto}.tnav a,.tnav button{white-space:nowrap;padding:.55rem .8rem;border-radius:99px;color:var(--muted);font-weight:600;font-size:.92rem;border:0;background:none;min-height:40px;transition:color .2s,background .2s}
 .tnav a:hover,.tnav button:hover{color:var(--fg)}.tnav a.active{color:var(--fg);background:var(--card2)}
 .tright{display:flex;align-items:center;gap:.6rem;flex:none}
@@ -195,6 +195,7 @@ details.rev .tt{color:var(--muted);font-variant-numeric:tabular-nums}
 .mbr summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;list-style:none}.mbr summary::-webkit-details-marker{display:none}.mbr summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--acc12);color:var(--accent);margin-right:.6rem;flex:none;font-weight:800;transition:transform .3s}.mbr[open] summary::before{content:"−"}
 .mbr ul{margin:0 0 .8rem;padding-left:1.9rem;display:grid;gap:.35rem;font-size:.93rem;color:var(--muted)}
 .filters>summary{cursor:pointer;font-weight:800;font-size:1.05rem;min-height:44px;display:flex;flex-direction:column;justify-content:center;list-style:none}.filters>summary::-webkit-details-marker{display:none}.filters>summary small{color:var(--muted);font-weight:500;font-size:.85rem}.filters>summary::after{content:"Toque para ajustar";font-size:.75rem;color:var(--accent);font-weight:700}.filters[open]>summary::after{content:"Ocultar"}
+.credit{text-align:center;font-size:.8rem;color:var(--muted);padding:0 1rem 1.6rem;margin:0}.credit b{color:var(--fg);font-weight:700}.msheet .credit{padding:1.1rem 0 0}
 /* figuras */
 .qimg{margin:.9rem 0 .3rem;display:flex;justify-content:center}.qimg svg{width:100%;max-width:200px;height:auto;background:#fff;border-radius:14px;padding:10px}.qimg svg[viewBox^="0 0 3"]{max-width:420px}
 /* TAF */
@@ -339,11 +340,11 @@ body.light .dinput{color-scheme:light}body.light .msheet{background:#0003}
 .dinput{color-scheme:dark}body.light .dinput{color-scheme:light}
 </style></head><body>
 <header class="top">
- <a class="logo" href="#home"><i><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="#0c0c0e"/></svg></i><span>Operação Aprovação</span></a>
+ <a class="logo" href="#home"><i><svg viewBox="96 104 320 290" aria-hidden="true"><path d="M100 206c40-60 112-90 156-90s116 30 156 90l-34 70H134z" fill="#111114"/><rect x="134" y="270" width="244" height="40" rx="6" fill="#111114"/><rect x="134" y="282" width="244" height="12" fill="#ff8a2a"/><path d="M124 312h264c-14 42-66 70-132 70s-118-28-132-70z" fill="#111114"/><polygon points="256.0,160.0 266.0,186.2 294.0,187.6 272.2,205.3 279.5,232.4 256.0,217.0 232.5,232.4 239.8,205.3 218.0,187.6 246.0,186.2" fill="#ff8a2a"/></svg></i><span>Missão Farda</span></a>
  <nav class="tnav"><a data-nav="home" href="#home">Início</a><a data-nav="plano" href="#plano">Plano</a><a data-nav="simulado" href="#simulado">Simulados</a><a data-nav="prova" href="#prova">Prova real</a><a data-nav="questoes" href="#questoes">Questões</a><a data-nav="estudos" href="#estudos">Estudos</a><button data-more aria-haspopup="dialog">Mais</button></nav>
  <div class="tright"><span id="sync" class="sync off">Carregando…</span><button class="btn small" id="authbtn" hidden>Entrar com Google</button></div>
 </header>
-<main><div id="view"></div><p class="disclaimer">Questões inéditas no estilo das bancas (IDECAN, UECE/Funece, Cebraspe), baseadas nos últimos editais. Confira sempre o edital oficial.</p></main>
+<main><div id="view"></div><p class="disclaimer">Questões inéditas no estilo das bancas (IDECAN, UECE/Funece, Cebraspe), baseadas nos últimos editais. Confira sempre o edital oficial.</p><footer class="credit">© 2026 Missão Farda · Desenvolvido por <b>Alway-L</b> | Todos os direitos reservados</footer></main>
 <nav class="tabbar" aria-label="Navegação principal">
  <a data-nav="home" href="#home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a>
  <a data-nav="plano" href="#plano"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="3"/></svg>Plano</a>
@@ -359,7 +360,8 @@ body.light .dinput{color-scheme:light}body.light .msheet{background:#0003}
   <a data-nav="cronograma" href="#cronograma">Cronograma<small>Ciclo de estudos</small></a><a data-nav="pomodoro" href="#pomodoro">Pomodoro<small>Blocos de foco</small></a><a data-nav="redacao" href="#redacao">Redação<small>Treino da discursiva</small></a><a data-nav="metodos" href="#metodos">Métodos<small>Como estudar</small></a>
   <a data-nav="taf" href="#taf">Teste físico (TAF)<small>Índices e treino</small></a><a data-nav="maiscai" href="#maiscai">O que mais cai<small>Mapa de prioridades</small></a><a data-nav="audio" href="#audio">Modo áudio<small>Estude ouvindo</small></a><a data-nav="conquistas" href="#conquistas">Conquistas<small>Medalhas e metas</small></a><a data-nav="liga" href="#liga">Liga semanal<small>Ranking entre amigos</small></a><a data-nav="recursos" href="#recursos">Materiais grátis<small>Provas e cursos</small></a><a data-nav="editor" href="#editor">Cadastrar questões<small>Seu banco próprio</small></a>
  </div>
- <div class="sbtns"><button class="btn small primary" data-install hidden>Instalar o app</button><a class="btn small" href="https://github.com/Alway-L/operacao-aprovacao/releases/latest/download/operacao-aprovacao.apk">Baixar app Android (APK)</a><button class="btn small" id="themebtn">Tema claro</button><button class="btn small" id="offbtn">Baixar para usar offline</button></div>
+ <div class="sbtns"><button class="btn small primary" data-install hidden>Instalar o app</button><a class="btn small" href="https://github.com/Alway-L/operacao-aprovacao/releases/latest/download/operacao-aprovacao.apk">Baixar app Missão Farda (Android)</a><button class="btn small" id="themebtn">Tema claro</button><button class="btn small" id="offbtn">Baixar para usar offline</button></div>
+ <p class="credit">Missão Farda · Desenvolvido por <b>Alway-L</b> | Todos os direitos reservados</p>
 </div></div>
 <div class="toast" id="toast"></div>
 <script>
@@ -1152,7 +1154,7 @@ async function provaPDF(P, onlySheet){
   const c = A.conc(P.cid), doc = new lib.jsPDF({unit:'mm', format:'a4'}), W = 210, M = 15; let y = M;
   const line = (t, size, bold, gap) => { doc.setFont('helvetica', bold?'bold':'normal'); doc.setFontSize(size); const ls = doc.splitTextToSize(clean(t), W-2*M); ls.forEach(l=>{ if(y > 282){ doc.addPage(); y = M; } doc.text(l, M, y); y += size*0.42; }); y += gap||0; };
   if(!onlySheet){
-    line('Operação Aprovação · Prova completa '+c.sigla, 15, true, 1); line(c.nome+' · '+c.cargo+' · '+c.prova, 9, false, 4);
+    line('Missão Farda · Prova completa '+c.sigla, 15, true, 1); line(c.nome+' · '+c.cargo+' · '+c.prova, 9, false, 4);
     let lastSec = null, lastTx = null;
     P.items.forEach((it,k)=>{ if(it.sec!==lastSec){ y+=2; line(A.mat(it.sec).n.toUpperCase(), 11, true, 1); lastSec = it.sec; }
       const tx = (D.Q[it.qi]||{}).tx; if(tx && tx!==lastTx && D.TEXTOS[tx]){ line('Texto: '+D.TEXTOS[tx].t, 9, true); line(D.TEXTOS[tx].p, 9, false, 2); } lastTx = tx;
@@ -1195,7 +1197,7 @@ async function downloadOffline(){
   const src = window.__SRC; if(!src){ toast('Versão offline indisponível'); return; }
   const banco = JSON.stringify(D).replace(/</g,'\\u003c');
   const html = src.replace('<!--BANCO-->', '<script>window.__BANCO='+banco+';<\/script>');
-  const name = 'operacao-aprovacao-offline.html', dl = await cap('downloads');
+  const name = 'missao-farda-offline.html', dl = await cap('downloads');
   if(dl){ try{ await dl.save({filename:name, data:new Blob([html],{type:'text/html'})}); toast('Abra o arquivo salvo no navegador, mesmo sem internet'); }catch(e){ if(e && e.code!=='declined') toast('Não foi possível salvar o arquivo aqui'); } }
   else { const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([html],{type:'text/html'})); a.download=name; a.click(); }
 }
@@ -1287,14 +1289,14 @@ function bindPlano(){
   const rs = $('#rems'); if(rs) rs.onclick = async ()=>{ const hm = $('#rhr').value||'19:00'; try{ localStorage.setItem('cpf_rem', hm); }catch(e){}
     const [h,m] = hm.split(':'), d = new Date(); const ds = d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
     const url = location.href.split('#')[0]+'#plano';
-    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Operacao Aprovacao//PT-BR','BEGIN:VEVENT','UID:lembrete-'+Date.now()+'@operacao-aprovacao','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART:'+ds+'T'+h+m+'00','DURATION:PT30M','RRULE:FREQ=DAILY','SUMMARY:Estudar · Operação Aprovação','DESCRIPTION:Missões de hoje: '+url,'URL:'+url,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Hora de estudar','TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Missao Farda//PT-BR','BEGIN:VEVENT','UID:lembrete-'+Date.now()+'@missao-farda','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART:'+ds+'T'+h+m+'00','DURATION:PT30M','RRULE:FREQ=DAILY','SUMMARY:Estudar · Missão Farda','DESCRIPTION:Missões de hoje: '+url,'URL:'+url,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Hora de estudar','TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
     const blob = new Blob([ics],{type:'text/calendar'}), name = 'lembrete-estudo.ics', dl = await cap('downloads');
     if(dl){ try{ await dl.save({filename:name, data:blob}); }catch(e){} } else { const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; a.click(); }
     $('#remmsg').textContent = 'Abra o arquivo baixado e confirme no seu calendário. O lembrete repete todo dia às '+hm+'.'; };
   const rn = $('#remn'); if(rn) rn.onclick = async ()=>{ const p = await Notification.requestPermission(); const msg=$('#remmsg');
     if(p!=='granted'){ msg.textContent='Os avisos foram bloqueados. Use o lembrete do calendário.'; return; }
     try{ const reg = await navigator.serviceWorker.ready; if(reg.periodicSync){ await reg.periodicSync.register('lembrete',{minInterval:12*3600*1000}); msg.textContent='Avisos ativados: com o app instalado, você recebe um lembrete por dia.'; } else msg.textContent='Este navegador não envia avisos com o app fechado. Use o lembrete do calendário.';
-      reg.showNotification('Operação Aprovação',{body:'Avisos ativados. Bons estudos!', icon:'icon-192.png'}); }catch(e){ msg.textContent='Não foi possível ativar os avisos aqui. Use o lembrete do calendário.'; } };
+      reg.showNotification('Missão Farda',{body:'Avisos ativados. Bons estudos!', icon:'icon-192.png'}); }catch(e){ msg.textContent='Não foi possível ativar os avisos aqui. Use o lembrete do calendário.'; } };
 }
 
 /* ---------- desafio entre amigos ---------- */
@@ -1349,7 +1351,7 @@ function bindDesafio(p){ const d = parseCode(p);
     document.querySelectorAll('[data-dn]').forEach(b=>b.onclick=()=>{ n=+b.dataset.dn; b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); });
     $('#dcreate').onclick=()=>{ const code = cid+'.'+n+'.'+Math.floor(Math.random()*2e9+1e6).toString(36); saveDes({code, t:Date.now()}); location.hash='#desafio-'+code; }; return; }
   $('#dcopy').onclick = async ()=>{ const inp=$('#dlink'); try{ await navigator.clipboard.writeText(inp.value); toast('Link copiado'); }catch(e){ inp.select(); toast('Selecione e copie o link'); } };
-  $('#dshare')&&($('#dshare').onclick=()=>navigator.share({title:'Desafio Operação Aprovação', text:'Te desafio: '+A.conc(d.cid).sigla+', '+d.n+' questões. Bora ver quem vai melhor?', url:desLink(d.code)}).catch(()=>{}));
+  $('#dshare')&&($('#dshare').onclick=()=>navigator.share({title:'Desafio Missão Farda', text:'Te desafio: '+A.conc(d.cid).sigla+', '+d.n+' questões. Bora ver quem vai melhor?', url:desLink(d.code)}).catch(()=>{}));
   $('#dstart')&&($('#dstart').onclick=()=>{ const items = buildDes(d); if(items.length<d.n){ toast('Banco insuficiente para este desafio'); } DES = {d, items, ans:items.map(()=>undefined), i:0, t0:Date.now()}; desRun(); window.scrollTo({top:0}); });
   loadBoard(d.code); }
 
@@ -1472,7 +1474,7 @@ function auStop(){ AU.play=false; AU.tok++; try{ speechSynthesis.cancel(); }catc
 async function auLoop(){ const tok = ++AU.tok; AU.play = true; auDraw();
   try{ if(navigator.wakeLock) wake = await navigator.wakeLock.request('screen'); }catch(e){}
   while(AU.play && tok===AU.tok && AU.i < AU.list.length){ const it = AU.list[AU.i]; auDraw();
-    if('mediaSession' in navigator){ try{ navigator.mediaSession.metadata = new MediaMetadata({title:it.q.slice(0,80), artist:A.mat(it.m).n, album:'Operação Aprovação'}); }catch(e){} }
+    if('mediaSession' in navigator){ try{ navigator.mediaSession.metadata = new MediaMetadata({title:it.q.slice(0,80), artist:A.mat(it.m).n, album:'Missão Farda'}); }catch(e){} }
     await say(it.q, tok); if(tok!==AU.tok) return;
     if(it.a){ if(!(await sleep(AU.src==='fc'?AU.gap*1000:600, tok))) return; const el=$('#aua'); if(el) el.classList.add('on'); await say(it.a, tok); if(tok!==AU.tok) return; }
     if(!(await sleep(1200, tok))) return; AU.i++; }
@@ -1559,7 +1561,7 @@ function bindLiga(p){ const S = A.S; if(!S.ligas) S.ligas = [];
   const j = $('#ljoin'); if(j) j.onclick = ()=>{ if(!S.ligas.some(l=>l.code===p)) S.ligas.push({code:p, name:''}); A.save(); A.route(); };
   const lv = $('#lleave'); if(lv) lv.onclick = ()=>{ if(!lv.dataset.c){ lv.dataset.c=1; lv.textContent='Toque de novo para sair'; return; } S.ligas = S.ligas.filter(l=>l.code!==p); A.save(); location.hash='#liga'; };
   const cp = $('#lcopy'); if(cp) cp.onclick = async ()=>{ try{ await navigator.clipboard.writeText($('#dlink').value); toast('Link copiado'); }catch(e){ $('#dlink').select(); } };
-  const sh = $('#lshare'); if(sh) sh.onclick = ()=>navigator.share({title:'Liga Operação Aprovação', text:'Entra na minha liga de estudos! O ranking zera toda segunda.', url:ligaLink(p)}).catch(()=>{});
+  const sh = $('#lshare'); if(sh) sh.onclick = ()=>navigator.share({title:'Liga Missão Farda', text:'Entra na minha liga de estudos! O ranking zera toda segunda.', url:ligaLink(p)}).catch(()=>{});
   loadLiga(p); }
 
 /* ================= ganchos ================= */
