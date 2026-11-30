@@ -16,6 +16,6 @@ O app é uma Trusted Web Activity: abre o site no motor do Chrome, por isso o lo
 
 ### Assinatura fixa
 
-A chave de assinatura fica criptografada em `android/release.jks.enc` (AES-256). O workflow só consegue usá-la com o segredo `KEYSTORE_PASSWORD` (Settings > Secrets and variables > Actions). Sem o segredo, o APK sai com uma chave temporária.
+Crie o segredo `KEYSTORE_PASSWORD` em Settings > Secrets and variables > Actions, com uma senha sua de pelo menos 6 caracteres. Na primeira execução com o segredo, o workflow gera a chave, guarda-a criptografada (AES-256) em `android/release.jks.enc` e grava a impressão digital em `android/fingerprint.txt`. Sem o segredo, o APK sai com uma chave temporária.
 
 Para abrir em tela cheia, o domínio `alway-l.github.io` publica `/.well-known/assetlinks.json` com a impressão digital dessa chave.

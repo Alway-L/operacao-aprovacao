@@ -28,13 +28,23 @@ jobs:
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_PASSWORD" ] && [ -f android/release.jks.enc ]; then
-            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in android/release.jks.enc -out "$RUNNER_TEMP/release.jks" -pass env:KEYSTORE_PASSWORD
-            echo "KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
-            echo "Assinando com a chave fixa do app."
-          else
+          if [ -z "$KEYSTORE_PASSWORD" ]; then
             echo "::warning::Segredo KEYSTORE_PASSWORD ausente: APK assinado com chave temporária (para atualizar, desinstale a versão anterior)."
+            exit 0
           fi
+          KS="$RUNNER_TEMP/release.jks"
+          if [ -f android/release.jks.enc ] && openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in android/release.jks.enc -out "$KS" -pass env:KEYSTORE_PASSWORD 2>/dev/null && keytool -list -keystore "$KS" -storepass "$KEYSTORE_PASSWORD" >/dev/null 2>&1; then
+            echo "Usando a chave fixa já guardada no repositório."
+          else
+            echo "Gerando a chave fixa do app pela primeira vez."
+            rm -f "$KS"
+            keytool -genkeypair -storetype PKCS12 -keystore "$KS" -alias aprovacao -keyalg RSA -keysize 2048 -validity 10000 \
+              -storepass "$KEYSTORE_PASSWORD" -keypass "$KEYSTORE_PASSWORD" -dname "CN=Operacao Aprovacao, O=Alway-L, C=BR"
+            openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in "$KS" -out android/release.jks.enc -pass env:KEYSTORE_PASSWORD
+            keytool -list -v -keystore "$KS" -storepass "$KEYSTORE_PASSWORD" | grep -m1 'SHA256:' | sed 's/.*SHA256: *//' > android/fingerprint.txt
+            echo "NEW_KEY=1" >> "$GITHUB_ENV"
+          fi
+          echo "KEYSTORE_FILE=$KS" >> "$GITHUB_ENV"
 
       - name: Compilar APK
         env:
@@ -46,6 +56,15 @@ jobs:
         run: |
           gradle -p android assembleRelease --no-daemon --stacktrace
           cp android/app/build/outputs/apk/release/app-release.apk operacao-aprovacao.apk
+
+      - name: Guardar a chave criptografada no repositório (só na primeira vez)
+        if: env.NEW_KEY == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add android/release.jks.enc android/fingerprint.txt
+          git commit -m "Chave de assinatura do app (criptografada) e impressão digital"
+          git push
 
       - uses: actions/upload-artifact@v4
         with:
