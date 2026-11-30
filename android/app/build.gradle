@@ -2,6 +2,8 @@ plugins { id 'com.android.application' }
 
 def ks = System.getenv('KEYSTORE_FILE')
 
+def vc = Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+
 android {
     namespace 'io.github.alwayl.operacaoaprovacao'
     compileSdk 34
@@ -9,11 +11,11 @@ android {
         applicationId 'io.github.alwayl.operacaoaprovacao'
         minSdk 21
         targetSdk 34
-        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionCode vc
         versionName System.getenv('VERSION_NAME') ?: '1.0'
         manifestPlaceholders = [
             hostName: 'alway-l.github.io',
-            defaultUrl: 'https://alway-l.github.io/operacao-aprovacao/#home',
+            defaultUrl: "https://alway-l.github.io/operacao-aprovacao/?app=${vc}#home".toString(),
             launcherName: 'Missão Farda'
         ]
     }

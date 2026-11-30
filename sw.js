@@ -1,5 +1,5 @@
 /* Missão Farda · service worker (offline + lembrete) */
-const V = 'oa-1796076816';
+const V = 'oa-1796078382';
 const CORE = ['./', 'index.html', 'banco.json', 'fb.mjs', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 const CACHE_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'www.gstatic.com', 'cdnjs.cloudflare.com'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
@@ -16,6 +16,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.match(r).then(m => { const net = fetch(r).then(res => { if (res.ok || res.type === 'opaque') { const cp = res.clone(); caches.open(V).then(c => c.put(r, cp)); } return res; }).catch(() => m); return m || net; }));
   }
 });
+self.addEventListener('message', e => { if (e.data === 'skip') self.skipWaiting(); });
 self.addEventListener('periodicsync', e => {
   if (e.tag === 'lembrete') e.waitUntil(self.registration.showNotification('Hora de estudar', { body: 'Suas missões de hoje estão esperando no Missão Farda.', icon: 'icon-192.png', badge: 'icon-192.png', tag: 'lembrete', data: { url: './#plano' } }));
 });
