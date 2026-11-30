@@ -1,0 +1,23 @@
+{
+ "name": "Operação Aprovação · Concursos Policiais",
+ "short_name": "Aprovação",
+ "description": "Simulados, provas completas e plano de estudos para GCM Fortaleza, PMCE, PCCE, PF e PRF.",
+ "id": "/operacao-aprovacao/",
+ "start_url": "/operacao-aprovacao/#home",
+ "scope": "/operacao-aprovacao/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0c0c0e",
+ "theme_color": "#0c0c0e",
+ "lang": "pt-BR",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "shortcuts": [
+  {"name": "Plano de hoje", "url": "/operacao-aprovacao/#plano"},
+  {"name": "Questões", "url": "/operacao-aprovacao/#questoes"},
+  {"name": "Prova completa", "url": "/operacao-aprovacao/#prova"}
+ ]
+}
